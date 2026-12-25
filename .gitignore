@@ -1,0 +1,10 @@
+artifacts/
+YunMingChaoData/
+UserData/
+EBWebView/
+dist/
+artifacts/
+node_modules/
+*.tmp
+*.log
+*.installing-*
